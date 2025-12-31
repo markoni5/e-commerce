@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Static";
+  src: url("/fonts/GoogleSans_17pt-Italic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+#root {
+  font-family: "Static", Arial, sans-serif;
+}
